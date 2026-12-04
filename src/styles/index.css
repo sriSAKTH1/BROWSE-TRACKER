@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #080d18;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { min-height: 100%; margin: 0; }
+
+button { cursor: pointer; }
+
+button:focus-visible { outline: 2px solid #818cf8; outline-offset: 2px; }
+
+.app-shell,
+.popup-shell {
+  background: #080d18;
+}
+
+.app-sidebar { background: #0d1424; }
+.app-header { background: rgb(8 13 24 / 0.9); }
+
+[data-theme='light'] {
+  color-scheme: light;
+  --color-slate-50: #0f172a;
+  --color-slate-100: #1e293b;
+  --color-slate-200: #334155;
+  --color-slate-300: #475569;
+  --color-slate-400: #64748b;
+  --color-slate-500: #64748b;
+  --color-slate-600: #94a3b8;
+  --color-slate-700: #cbd5e1;
+  --color-slate-800: #e2e8f0;
+  --color-slate-900: #ffffff;
+  --color-slate-950: #f8fafc;
+}
+
+[data-theme='light'].app-shell,
+[data-theme='light'].popup-shell {
+  background: #f8fafc;
+}
+
+[data-theme='light'] .app-sidebar { background: #ffffff; }
+[data-theme='light'] .app-header { background: rgb(248 250 252 / 0.9); }
+[data-theme='light'] .site-logo-fallback { background: rgb(99 102 241 / 0.12); color: #4f46e5; }
+[data-theme='light'] .recharts-default-tooltip { background: #ffffff !important; border-color: #cbd5e1 !important; color: #334155 !important; }
+[data-theme='light'] .recharts-tooltip-label,
+[data-theme='light'] .recharts-tooltip-item { color: #334155 !important; }
