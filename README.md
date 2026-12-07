@@ -1,5 +1,9 @@
 # BrowseTrack
 
+<p align="center">
+  <img src="./public/browsetrack-icon.png" alt="BrowseTrack logo" width="128">
+</p>
+
 BrowseTrack is a privacy-first Chrome extension that measures browser activity locally. It tracks active web-domain sessions, ignores idle time, and shows an overview dashboard and compact popup without transmitting browsing data to a server.
 
 ## Current implementation
